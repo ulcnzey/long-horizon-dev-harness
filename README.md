@@ -42,3 +42,9 @@ pip install -r requirements.txt
 # 3. Yerel modeli indirin ve benchmark testini çalıştırın
 ollama pull qwen2.5-coder:7b
 python benchmark_runner.py
+
+## Detaylı Teknik Vaka Analizi (Medium)
+
+Sistemin mimari kararlarını, yerel modellerle (`qwen2.5-coder:7b`) yapılan deneylerde gözlemlenen **Şema Körlüğü** ve **Sessiz Mantık Hataları** bulgularını anlattığım makaleye buradan ulaşabilirsiniz:
+
+* [Yapay Zekaya Tek Soru Sormak Yetmediğinde: Sıfırdan “Agent Harness” İnşa Etmek](https://medium.com/@zeynepulcnn/yapay-zekaya-tek-soru-sormak-yetmedi%C4%9Finde-s%C4%B1f%C4%B1rdan-agent-harness-i%CC%87n%C5%9Fa-etmek-b2ab740a2c1c)
