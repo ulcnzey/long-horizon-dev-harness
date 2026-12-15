@@ -2,7 +2,7 @@
 
 Yerel büyük dil modelleri (Ollama / `qwen2.5-coder:7b`) ve **LangGraph** kullanılarak geliştirilmiş, çok adımlı veri analizi ve kod üretimi görevlerinde hata birikimini önleyen otonom **Agent Harness** altyapısı.
 
-![Agent Harness System Architecture](assets/architecture.png)
+![Agent Harness System Architecture](assets/architecture.jpeg)
 
 ## Mimari Genel Bakış
 
