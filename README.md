@@ -27,6 +27,12 @@ Tek geçişli (single-pass) LLM çağrıları uzun ufuklu görevlerde bağlam ka
 * **Geri Kazanım ve Gözlemlenebilirlik:** Görev 2'nin 1. adımında kod hatasız çalışmasına rağmen terminal çıktısı üretmediği için Doğrulama Ajanı adımı reddetmiş; yeniden planlama döngüsü (`Replan=1`) sonrasında ajan açık çıktı üreterek tüm süreci başarıyla tamamlamıştır.
 * **Şema Körlüğü (Schema Blindness):** Görev 1'de Türkçe sütun adları (`Kategori`, `Satis_Adedi`, `Birim_Fiyat`) yerine modelin önyargılı İngilizce sütun isimleri (`category`, `revenue`) kullanması `KeyError` döngüsüne yol açmıştır. Bu bulgu, ara adımlarda dinamik şema enjeksiyonunun kritik önemini göstermektedir.
 
+## Detaylı Teknik Vaka Analizi (Medium)
+
+Sistemin mimari kararlarını, yerel modellerle (`qwen2.5-coder:7b`) yapılan deneylerde gözlemlenen **Şema Körlüğü** ve **Sessiz Mantık Hataları** bulgularını anlattığım makaleye buradan ulaşabilirsiniz:
+
+* [Yapay Zekaya Tek Soru Sormak Yetmediğinde: Sıfırdan “Agent Harness” İnşa Etmek](https://medium.com/@zeynepulcnn/yapay-zekaya-tek-soru-sormak-yetmedi%C4%9Finde-s%C4%B1f%C4%B1rdan-agent-harness-i%CC%87n%C5%9Fa-etmek-b2ab740a2c1c)
+
 ## Kurulum ve Çalıştırma
 
 ```bash
@@ -42,9 +48,3 @@ pip install -r requirements.txt
 # 3. Yerel modeli indirin ve benchmark testini çalıştırın
 ollama pull qwen2.5-coder:7b
 python benchmark_runner.py
-
-## Detaylı Teknik Vaka Analizi (Medium)
-
-Sistemin mimari kararlarını, yerel modellerle (`qwen2.5-coder:7b`) yapılan deneylerde gözlemlenen **Şema Körlüğü** ve **Sessiz Mantık Hataları** bulgularını anlattığım makaleye buradan ulaşabilirsiniz:
-
-* [Yapay Zekaya Tek Soru Sormak Yetmediğinde: Sıfırdan “Agent Harness” İnşa Etmek](https://medium.com/@zeynepulcnn/yapay-zekaya-tek-soru-sormak-yetmedi%C4%9Finde-s%C4%B1f%C4%B1rdan-agent-harness-i%CC%87n%C5%9Fa-etmek-b2ab740a2c1c)
