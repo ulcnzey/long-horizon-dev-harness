@@ -1,0 +1,3 @@
+Veri seti incelemesi tamamlandı.
+Eksik değerler dolduruldu.
+Her kategorideki toplam ciro hesaplandı.
